@@ -838,6 +838,9 @@ navigation:
               - page: Llama Index
                 path: ./docs-v2/integrations/llama_index.mdx
                 slug: llama_index
+              - page: Locus
+                path: ./docs-v2/integrations/locus.mdx
+                slug: locus
               - page: Microsoft Agent Framework
                 path: ./docs-v2/integrations/microsoft-agent-framework.mdx
                 slug: microsoft-agent-framework
